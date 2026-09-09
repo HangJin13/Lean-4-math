@@ -1,0 +1,16 @@
+name = "betasep49"
+version = "0.1.0"
+defaultTargets = ["BetaSep49"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "v4.19.0"
+
+[[lean_lib]]
+name = "BetaSep49"
+roots = ["BetaSep49", "Generation", "InvariantDefinitions", "Diagonal", "InvariantLowerBound", "Laurent", "UpperFive", "RepresentationDecomposition", "Results", "CoordinateTransport", "FiveHelly", "CRTFive", "CharacterHelly", "OrbitSeparation", "GlobalUpper"]
+
+
+
+

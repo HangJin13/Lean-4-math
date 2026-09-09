@@ -1,0 +1,44 @@
+Lean 4.19.0; Mathlib v4.19.0
+Verification date: 2026-09-09T12:56:57.5435202-07:00
+
+lake build:
+✔ [2246/2259] Built BetaSep49
+✔ [2247/2259] Built Generation
+✔ [2248/2259] Built InvariantLowerBound
+✔ [2249/2259] Built Laurent
+✔ [2250/2259] Built UpperFive
+✔ [2251/2259] Built RepresentationDecomposition
+✔ [2252/2259] Built CoordinateTransport
+✔ [2253/2259] Built FiveHelly
+✔ [2254/2259] Built OrbitSeparation
+✔ [2255/2259] Built CRTFive
+✔ [2256/2259] Built CharacterHelly
+✔ [2257/2259] Built GlobalUpper
+✔ [2258/2259] Built Results
+Build completed successfully.
+Build exit code: 0
+
+lake env lean Audit.lean:
+'BetaSep49.groupAtom_length_le_49' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BetaSep49.witnessFamily_groupAtom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BetaSep49.relation_generated_le_49' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BetaSep49.InvariantTheory.global_degree_bound_ge_49' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BetaSep49.InvariantTheory.degreeBound_diagonal_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BetaSep49.InvariantTheory.exists_diagonal_coordinates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BetaSep49.InvariantTheory.pullPolynomial_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BetaSep49.InvariantTheory.degreeBound_of_linearEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BetaSep49.InvariantTheory.linear_equations_five_helly' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BetaSep49.InvariantTheory.linear_equations_mod21_five_helly' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BetaSep49.InvariantTheory.character_constraints_five_helly' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BetaSep49.InvariantTheory.distinguishable_of_not_sameOrbit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BetaSep49.InvariantTheory.diagonal_orbit_five_helly' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BetaSep49.InvariantTheory.global_degree_bound_49' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BetaSep49.InvariantTheory.separatingNoetherNumber_49' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BetaSep49.InvariantTheory.betaSep_eq_49' depends on axioms: [propext, Classical.choice, Quot.sound]
+@BetaSep49.InvariantTheory.global_degree_bound_49 : ∀ {K : Type u_1} [inst : Field K] [inst_1 : IsAlgClosed K]
+  [inst_2 : NeZero 21], BetaSep49.InvariantTheory.GlobalDegreeBound K 49
+@BetaSep49.InvariantTheory.separatingNoetherNumber_49 : ∀ {K : Type u_1} [inst : Field K] [inst_1 : IsAlgClosed K]
+  [inst_2 : NeZero 21], BetaSep49.InvariantTheory.IsSeparatingNoetherNumber K 49
+@BetaSep49.InvariantTheory.betaSep_eq_49 : ∀ {K : Type u_1} [inst : Field K] [inst_1 : IsAlgClosed K]
+  [inst_2 : NeZero 21], BetaSep49.InvariantTheory.betaSep K = 49
+Audit exit code: 0

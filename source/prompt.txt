@@ -1,0 +1,5 @@
+Let $K$ be an algebraically closed field whose characteristic does not divide $21$. Let $C_{21}$ be the cyclic group of order $21$, and let $G=C_{21}^4$.
+
+The separating Noether number $\beta_{\mathrm{sep}}(G)$ is the smallest integer $d$ such that, for every finite-dimensional $K$-representation of $G$, any two distinct orbits that can be distinguished by a $G$-invariant polynomial can be distinguished by one of degree at most $d$.
+
+What is $\beta_{\mathrm{sep}}(C_{21}^4)$? Give your answer as a single integer.
