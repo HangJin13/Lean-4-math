@@ -452,15 +452,15 @@ theorem zeroSum_maximum_49 :
 theorem witnessFamily_distinct :
     ∀ i j : Fin 5, witnessFamily i = witnessFamily j → i = j := by decide
 
-/-! ## Explicit interface to the external invariant-theoretic theorem
+/-! ## A conditional corollary of the zero-sum calculation
 
-`beta` below denotes the separating Noether number from the mathematical prompt.
-Its definition in terms of representations, orbits and invariant polynomials is
-NOT implemented in this standard-library-only project.  The missing bridge is
-therefore a visible hypothesis of `beta_sep_eq_49_of_characterization`.
+This module uses only Lean's standard library. It proves `zeroSum_maximum_49`
+and derives `beta_sep_eq_49_of_characterization` for any natural number `beta`
+satisfying the explicit hypothesis `SeparatingCharacterization beta`.
 
-This is a conditional corollary, not an unconditional formalization of all
-invariant theory.  In contrast, `zeroSum_maximum_49` is proved unconditionally.
+The full formalization defines `betaSep` in `InvariantDefinitions.lean` using
+representations and invariant polynomials. In `Results.lean`, `betaSep_eq_49`
+combines the proved lower and upper bounds without assuming this characterization.
 -/
 
 def ZeroSumBound (d : Nat) : Prop :=
